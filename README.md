@@ -43,5 +43,4 @@ This visualizer implements the **Edmonds-Karp** variant of Ford-Fulkerson using 
 | Add Node/Edge | Edit graph interactively |
 
 ## 📸 Preview
-![Preview](<img width="1918" height="1021" alt="Preview" src="https://github.com/user-attachments/assets/fd419ca2-efc9-4334-b959-92ea5fd8b65d" />
-)
+![Preview](Preview.png)
